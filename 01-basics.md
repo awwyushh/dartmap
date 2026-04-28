@@ -9,6 +9,6 @@ Dart SDK provides
 
 ## Setup on Arch Linux
 
-`bash
-	sudo pacman -S dart
-`
+```bash
+sudo pacman -S dart
+```
