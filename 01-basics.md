@@ -12,3 +12,14 @@ Dart SDK provides
 ```bash
 sudo pacman -S dart
 ```
+
+## Creating a Dart Project
+
+```bash
+dart create -t <template> <project_name>
+cd <project_name>
+```
+
+Available templates: 
+> cli, console, package, server-shelf, web
+
